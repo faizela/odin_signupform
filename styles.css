@@ -1,0 +1,51 @@
+:root{
+    font-size: 20px;
+    
+}
+
+body {
+    /* background-image: url('./assets/wallpaper.jpeg'); */
+}
+
+
+.top_container {
+    background-image: url('assets/wallpaper.jpeg');
+    width: 2900px;
+    height: 1080px;
+
+
+}
+
+.intro{
+    text-align: center;
+}
+
+.intro p{
+    font-size: 1.5rem;
+}
+
+form {
+    border: 10px dotted blue;
+    font-size: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap:2rem;
+    justify-content: center;
+    align-items: center;
+  
+   
+}
+
+.top_form {
+    margin-right: 2rem;
+}
+
+label, input {
+     font-size: 1.5rem
+}
+
+/* 
+.form_container {
+  
+=
+} */
